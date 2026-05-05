@@ -71,3 +71,80 @@ ALTER TABLE order_items
 
 	
 	
+--Agregamos los datos desde el archivo csv
+
+	
+--Para la tabla de Foodtruks
+	
+USE FoodTrack_DB;
+
+
+BULK INSERT foodtrucks
+FROM 'F:\CRISTIAN\CRISTIAN\CURSOS\CURSO HENRY\ANÁLISIS DE DATOS IA\M2\Lecture 1\Homework M2L1\foodtrack-db\data\foodtrucks.csv'
+WITH (
+    FIRSTROW = 2,          
+    FIELDTERMINATOR = ',', 
+    ROWTERMINATOR = '0x0a',
+    TABLOCK
+);
+
+
+--Para la Tabla Locations (Ubicaciones)
+BULK INSERT locations
+FROM 'F:\CRISTIAN\CRISTIAN\CURSOS\CURSO HENRY\ANÁLISIS DE DATOS IA\M2\Lecture 1\Homework M2L1\foodtrack-db\data\locations.csv'
+WITH (
+    FIRSTROW = 2,          
+    FIELDTERMINATOR = ',', 
+    ROWTERMINATOR = '0x0a',
+    TABLOCK
+);
+	
+	
+-- Para la Tabla de productos
+BULK INSERT products
+FROM 'F:\CRISTIAN\CRISTIAN\CURSOS\CURSO HENRY\ANÁLISIS DE DATOS IA\M2\Lecture 1\Homework M2L1\foodtrack-db\data\products.csv'
+WITH (
+    FIRSTROW = 2,          
+    FIELDTERMINATOR = ',', 
+    ROWTERMINATOR = '0x0a',
+    TABLOCK
+);
+	
+	
+	
+-- Para la Tabla de ordenes
+BULK INSERT orders
+FROM 'F:\CRISTIAN\CRISTIAN\CURSOS\CURSO HENRY\ANÁLISIS DE DATOS IA\M2\Lecture 1\Homework M2L1\foodtrack-db\data\orders.csv'
+WITH (
+    FIRSTROW = 2,          
+    FIELDTERMINATOR = ',', 
+    ROWTERMINATOR = '0x0a',
+    TABLOCK
+);
+	
+	
+	
+-- Para la Tabla de items en orden
+BULK INSERT order_items 
+FROM 'F:\CRISTIAN\CRISTIAN\CURSOS\CURSO HENRY\ANÁLISIS DE DATOS IA\M2\Lecture 1\Homework M2L1\foodtrack-db\data\order_items.csv'
+WITH (
+    FIRSTROW = 2,          
+    FIELDTERMINATOR = ',', 
+    ROWTERMINATOR = '0x0a',
+    TABLOCK
+);
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
