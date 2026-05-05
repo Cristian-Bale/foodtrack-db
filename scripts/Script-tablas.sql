@@ -63,6 +63,10 @@ CREATE TABLE order_items (
 
 );
 
+--Agregar columna de tiempo en order_items
+
+ALTER TABLE order_items
+	ADD order_time DATETIME  NOT NULL DEFAULT GETDATE()
 
 
 	
